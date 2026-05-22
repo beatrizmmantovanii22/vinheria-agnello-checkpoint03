@@ -1,0 +1,51 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: verdana, sans-serif;
+}
+
+.container-pai{
+    background: linear-gradient(rgba(75, 74, 74, 0.31), rgba(0,0,0,0.5)), url('../assets/imgs/fundo.png') no-repeat center center fixed;
+    filter: brightness(50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+}
+
+.container{
+    color: white;
+    text-align: center;
+    background: rgba(65, 65, 65, 0.452);
+    backdrop-filter: blur(10px);
+    width: 60%;
+    height: 60vh;
+    padding: 0 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    box-sizing: border-box;
+    border-radius: 20px;
+    object-fit: cover;
+    border: 1px solid #ffffff85;
+    box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+}
+
+.titulo{
+    font-size: 3rem;
+    margin-bottom: 30px;
+    color: #d45a5a;
+    text-shadow:
+        0 0 5px #5c0000,
+        0 0 10px #5c0000,
+        0 0 20px #7a0000,
+        0 0 40px #2b0000,
+        0 0 80px #2b0000;
+}
+
+p{
+    line-height: 2;
+    font-size: 1.2rem;
+}
